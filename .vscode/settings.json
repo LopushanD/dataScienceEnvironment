@@ -1,0 +1,5 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python.defaultInterpreterPath": "/home/dima/dataScience/data-science-assignment-1/y/envs/dataScience/bin/python",
+    "python-envs.pythonProjects": []
+}

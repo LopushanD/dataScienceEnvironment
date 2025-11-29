@@ -1,0 +1,13 @@
+y/*
+envs/
+pkgs/
+.cache/
+__pycache__/
+
+# Python build artifacts
+*.so
+*.conda
+*.zip
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
